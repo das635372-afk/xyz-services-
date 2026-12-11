@@ -1,0 +1,445 @@
+
+/* =================================
+   XYZ SERVICES - MAIN DESIGN
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050505;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+
+/* =================================
+   NAVBAR
+================================= */
+
+.navbar {
+    width: 96%;
+    min-height: 82px;
+    margin: 18px auto 0;
+    padding: 15px 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #151515;
+    border: 1px solid #333333;
+    border-radius: 22px;
+
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: #078cff;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 600;
+
+    padding: 13px 20px;
+    border-radius: 30px;
+
+    transition: 0.3s ease;
+}
+
+.navbar nav a:first-child {
+    background: #087cff;
+}
+
+.navbar nav a:hover {
+    background: #087cff;
+    color: white;
+}
+
+
+/* =================================
+   MAIN SERVICES SECTION
+================================= */
+
+.services-section {
+    width: 90%;
+    max-width: 1250px;
+    margin: 65px auto;
+    text-align: center;
+}
+
+.services-section h1 {
+    font-size: 64px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.services-section h1 span {
+    color: #078cff;
+}
+
+.services-section > p {
+    color: #bdbdbd;
+    font-size: 22px;
+    margin-bottom: 32px;
+}
+
+
+/* =================================
+   SEARCH BAR
+================================= */
+
+.search-box {
+    width: 95%;
+    margin: 0 auto 35px;
+}
+
+.search-box input {
+    width: 100%;
+    height: 65px;
+
+    padding: 0 30px;
+
+    background: #1b1b1b;
+    border: 2px solid #363636;
+    border-radius: 50px;
+
+    color: white;
+    font-size: 20px;
+
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.search-box input:focus {
+    border-color: #078cff;
+    box-shadow: 0 0 12px rgba(7, 140, 255, 0.25);
+}
+
+.search-box input::placeholder {
+    color: #aaaaaa;
+}
+
+
+/* =================================
+   SERVICES GRID
+================================= */
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px 22px;
+    text-align: left;
+}
+
+
+/* =================================
+   SERVICE CARDS / BUTTONS
+================================= */
+
+.service-card {
+    min-height: 95px;
+    padding: 18px 28px;
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    background: linear-gradient(
+        120deg,
+        #202020,
+        #292929
+    );
+
+    border: 1px solid #292929;
+    border-radius: 18px;
+
+    text-decoration: none;
+    color: #ffffff;
+
+    font-size: 21px;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    background: #252d38;
+    border-color: #078cff;
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 20px rgba(0, 140, 255, 0.15);
+}
+
+
+/* SERVICE ICONS */
+
+.service-icon {
+    width: 55px;
+    min-width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 36px;
+    color: #ffffff;
+}
+
+
+/* RIGHT ARROW */
+
+.arrow {
+    margin-left: auto;
+    font-size: 38px;
+    color: #ffffff;
+    transition: 0.3s ease;
+}
+
+.service-card:hover .arrow {
+    color: #078cff;
+    transform: translateX(5px);
+}
+
+
+/* =================================
+   ABOUT SECTION
+================================= */
+
+.about-section,
+.contact-section {
+    width: 90%;
+    max-width: 1100px;
+    margin: 65px auto;
+    padding: 35px 25px;
+
+    text-align: center;
+
+    background: #171717;
+    border: 1px solid #303030;
+    border-radius: 20px;
+}
+
+.about-section h2,
+.contact-section h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #078cff;
+}
+
+.about-section p,
+.contact-section p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #cccccc;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    width: 100%;
+    padding: 25px 15px;
+
+    text-align: center;
+
+    background: #111111;
+    border-top: 1px solid #292929;
+
+    color: #aaaaaa;
+    font-size: 15px;
+}
+
+
+/* =================================
+   TABLET RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .navbar nav {
+        gap: 5px;
+    }
+
+    .navbar nav a {
+        font-size: 14px;
+        padding: 11px 12px;
+    }
+
+    .services-section h1 {
+        font-size: 48px;
+    }
+
+    .service-card {
+        font-size: 17px;
+        gap: 12px;
+        padding: 15px;
+    }
+
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        width: 94%;
+        min-height: auto;
+
+        margin-top: 10px;
+        padding: 15px 12px;
+
+        flex-direction: column;
+        gap: 15px;
+
+        border-radius: 16px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .navbar nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+
+    .navbar nav a {
+        font-size: 13px;
+        padding: 10px 12px;
+    }
+
+    .services-section {
+        width: 92%;
+        margin: 45px auto;
+    }
+
+    .services-section h1 {
+        font-size: 37px;
+    }
+
+    .services-section > p {
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 25px;
+    }
+
+    .search-box {
+        width: 100%;
+        margin-bottom: 25px;
+    }
+
+    .search-box input {
+        height: 54px;
+        padding: 0 18px;
+        font-size: 15px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .service-card {
+        min-height: 75px;
+        padding: 12px 17px;
+        gap: 17px;
+        font-size: 17px;
+        border-radius: 14px;
+    }
+
+    .service-icon {
+        width: 42px;
+        min-width: 42px;
+        height: 42px;
+        font-size: 29px;
+    }
+
+    .arrow {
+        font-size: 30px;
+    }
+
+    .about-section,
+    .contact-section {
+        width: 92%;
+        margin: 35px auto;
+        padding: 25px 18px;
+    }
+
+    .about-section h2,
+    .contact-section h2 {
+        font-size: 24px;
+    }
+
+    .about-section p,
+    .contact-section p {
+        font-size: 15px;
+    }
+
+    footer {
+        font-size: 13px;
+    }
+
+}
+
+
+/* =================================
+   EXTRA SMALL MOBILE
+================================= */
+
+@media (max-width: 360px) {
+
+    .navbar nav a {
+        font-size: 12px;
+        padding: 9px 9px;
+    }
+
+    .services-section h1 {
+        font-size: 32px;
+    }
+
+    .service-card {
+        font-size: 15px;
+    }
+
+}
