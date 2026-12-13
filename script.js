@@ -119,10 +119,6 @@ console.log("XYZ SERVICES JavaScript Loaded Successfully!");
 
 
 
-
-
-
-
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
   apiKey: "AIzaSyDankAgj4mQ-hIyBOybp3ChiznWWU2wddU",
